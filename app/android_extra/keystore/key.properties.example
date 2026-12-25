@@ -1,0 +1,5 @@
+storeFile=meuauto.p12
+storePassword=CHANGE_ME
+keyAlias=CHANGE_ME
+keyPassword=CHANGE_ME
+storeType=PKCS12

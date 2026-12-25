@@ -1,0 +1,7 @@
+*.p12
+*.jks
+*.keystore
+key.properties
+*.apk
+*.aab
+.DS_Store
